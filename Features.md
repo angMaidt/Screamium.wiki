@@ -9,17 +9,17 @@
      * Links to create a new story and view your published stories
 2. Stories
  * A logged-in user can:
-  * Publish stories
-  * View all stories on the site
-  * Edit their own published stories
-  * Delete their own published stories
+   * Publish stories
+   * View all stories on the site
+   * Edit their own published stories
+   * Delete their own published stories
  * A logged-out user can:
-  * View all stories on the site
+   * View all stories on the site
 3. Comments
  * A logged-in user can:
-  * Leave comments on other user's stories as well as their own
-  * Read comments on stories
-  * Edit their own comments
-  * Delete their own comments
+   * Leave comments on other user's stories as well as their own
+   * Read comments on stories
+   * Edit their own comments
+   * Delete their own comments
  * A logged-out user can:
-  * View comments on stories
+   * View comments on stories
