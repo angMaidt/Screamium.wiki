@@ -4,9 +4,9 @@
  * Users can sign up, login, and logout
  * Users can easily view the full site through a guest/demo user login
  * After logging in, a user is directed to their homepage 
-  * Their homepage contains:
-   * A story feed containing previews of stories, as well as a link to view the whole story
-   * Links to create a new story and view your published stories
+   * Their homepage contains:
+     * A story feed containing previews of stories, as well as a link to view the whole story
+     * Links to create a new story and view your published stories
 2. Stories
  * A logged-in user can:
   * Publish stories
