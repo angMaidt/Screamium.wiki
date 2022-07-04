@@ -25,6 +25,12 @@
 * Node.js
 * Heroku
 
+## Installation Instructions
+* Clone repo to desired location
+* cd into /backend and npm start
+* cd into /frontend and npm start
+* If window does not automatically open, navigate in your browser to localhost:3000
+
 ## Planning
 * [API Routes](https://github.com/angMaidt/Screamium/wiki/API-Routes)
 * [Frontend Routes](https://github.com/angMaidt/Screamium/wiki/Frontend-Routes)
