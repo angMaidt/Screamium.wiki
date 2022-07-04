@@ -23,3 +23,5 @@
    * Delete their own comments
  * A logged-out user can:
    * View comments on stories
+## 4. Genres
+  * All users can read stories from specific genres 
