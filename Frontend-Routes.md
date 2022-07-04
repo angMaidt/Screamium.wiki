@@ -26,8 +26,10 @@ This page displays a form for a user to publish their own stories. It is inacces
 ## `/stories/:storyId`
 This page displays an individual story
 * Comments are displayed form the right when a user hits the comment icon
+
 If a user is logged-in: 
 * They are able to leave comments on the story
+
 If a story/comment belongs to the currently logged-in user:
 * They are able edit and delete their own story/comments on this page
 * All edit and delete functionalities are modals
