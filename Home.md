@@ -2,7 +2,7 @@
 
 **Screamium** is a clone of Medium, the popular hosting site for user-submitted articles and thought pieces. Screamium focuses on the spookier side of user content, encouraging users to submit their own tales from beyond. Screamium was created using Postgres, Express, React, and Node.js.
 
-![splash-page](https://user-images.githubusercontent.com/100968885/177102383-defcefd1-d111-4442-a208-539fa9e66c85.png)
+![splash-page-2 0](https://user-images.githubusercontent.com/100968885/177124280-1f0622fc-4a01-48a9-bef6-6a074bea98d3.png)
 
 ## Features
 ### [Users](https://github.com/angMaidt/Screamium/wiki/Features#1-users)
