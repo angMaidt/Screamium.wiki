@@ -6,8 +6,21 @@
 
 ### Features
 
+#### Users
+![user-login](https://user-images.githubusercontent.com/100968885/177102796-454bf291-c3a9-41e3-be01-0c0e0633945a.png)
+#### Stories
+![story-view](https://user-images.githubusercontent.com/100968885/177103208-cb892499-0222-4585-9bf4-7b8e41e3a8f9.png)
+![publish-story](https://user-images.githubusercontent.com/100968885/177103319-d495cc69-7241-42d2-829c-f188b175c719.png)
+![edit-story](https://user-images.githubusercontent.com/100968885/177103559-0d6b3ff2-4868-4ce4-9065-c1025f839b48.png)
+#### Comments
+![comments-view](https://user-images.githubusercontent.com/100968885/177104554-ddbe3578-57b1-4f0c-89b4-cfdd2253a598.png)
+![new-comment](https://user-images.githubusercontent.com/100968885/177104035-38cebfa3-95a5-4a24-82b3-6b6f8a7ca4d3.png)
+![edit-comment](https://user-images.githubusercontent.com/100968885/177104326-6bea8ec7-fe25-472d-8096-950392de11aa.png)
+#### Genres
+![genre-page](https://user-images.githubusercontent.com/100968885/177104714-2c172b42-b6c4-403f-8aa8-17aa9ad8b0f3.png)
 
 ### Technologies Used
+
 
 ### Planning
 * [API Routes](https://github.com/angMaidt/Screamium/wiki/API-Routes)
