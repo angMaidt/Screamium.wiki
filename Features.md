@@ -46,3 +46,6 @@
 
 #### *Genres View*
 ![genre-page](https://user-images.githubusercontent.com/100968885/177104714-2c172b42-b6c4-403f-8aa8-17aa9ad8b0f3.png)
+
+## 5. Bookmarks
+ * A logged-in user can bookmark a story to save it under their 'My Stories' tab
